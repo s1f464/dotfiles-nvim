@@ -2,6 +2,6 @@
 
 My [Neovim](https://neovim.io/) config.
 
-    NVIM v0.12.6
+    NVIM v0.13.0
     Build type: RelWithDebInfo
-    LuaJIT 2.1.1788856981
+    LuaJIT 2.1.1795877850
