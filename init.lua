@@ -72,9 +72,16 @@ vim.api.nvim_create_autocmd("FileType", {
 
 vim.api.nvim_create_autocmd("TextYankPost", {
   callback = function()
-    vim.hl.hl_op()
+    vim.hl.hl_op({ higroup = "Visual" })
   end,
   desc = "Briefly highlight yanked text",
+})
+
+vim.api.nvim_create_autocmd("TextPutPost", {
+  callback = function()
+    vim.hl.hl_op({ higroup = "Visual" })
+  end,
+  desc = "Briefly highlight put text",
 })
 
 vim.api.nvim_create_autocmd("LspAttach", {
