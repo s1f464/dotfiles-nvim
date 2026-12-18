@@ -27,7 +27,7 @@ require("lze").load({
       "rust_analyzer",
       "svelte",
       "tailwindcss",
-      "taplo",
+      "tombi",
       "tsc",
       "ty",
       "yamlls",
